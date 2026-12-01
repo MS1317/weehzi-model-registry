@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T23:56:25.707Z",
+  "generatedAt": "2026-12-01T05:52:27.128Z",
   "entries": [
     {
       "provider": "anthropic",
@@ -316,29 +316,6 @@
       },
       "provenance": {
         "source": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
-        "readAt": "2026-11-17T06:13:18.029Z"
-      }
-    },
-    {
-      "provider": "anthropic",
-      "modelId": "claude-sonnet-4-5-20250929",
-      "profile": {
-        "name": "Claude Sonnet 4.5",
-        "contextWindow": 200000,
-        "maxOutputTokens": 64000,
-        "price": {
-          "inputPerMillion": 3,
-          "outputPerMillion": 15
-        },
-        "knowledgeCutoff": "Jan 2025",
-        "reasoning": true,
-        "lifecycle": {
-          "status": "deprecated",
-          "note": "Claude Sonnet 4.5 is deprecated: it is still functional but no longer recommended, and retires on November 30, 2026. Recommended replacement: Claude Sonnet 5.5. See Claude Sonnet 5.5 · Migrate to Claude Sonnet 5.5"
-        }
-      },
-      "provenance": {
-        "source": "https://platform.claude.com/docs/en/models/sonnet-4-5/overview",
         "readAt": "2026-11-17T06:13:18.029Z"
       }
     },
@@ -1898,7 +1875,6 @@
           "reasoning",
           "text-to-text"
         ],
-        "parameters": 220490854016,
         "contextWindow": 262144,
         "inputModalities": [
           "text",
@@ -1914,7 +1890,7 @@
       },
       "provenance": {
         "source": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-01T05:52:27.128Z"
       }
     },
     {
@@ -3035,8 +3011,8 @@
       "modelId": "chatgpt-image-latest",
       "profile": {
         "name": "chatgpt-image-latest",
-        "summary": "Previous image model used in ChatGPT.",
-        "description": "This points to the Image snapshot previously used in ChatGPT. We recommend GPT-Image-2.5 Sunburst for API use.",
+        "summary": "Retired image generation model",
+        "description": "OpenAI shut down chatgpt-image-latest on December 1, 2026. For the Image API, use GPT-Image-2.6 Sunburst or GPT-Image-2.6 Flare. For the Responses API, see the image generation tool guide. See the deprecation notice.",
         "inputModalities": [
           "text",
           "image"
@@ -3049,18 +3025,11 @@
         "structuredOutput": false,
         "features": [
           "inpainting"
-        ],
-        "price": {
-          "inputPerMillion": 5,
-          "outputPerMillion": 10
-        },
-        "lifecycle": {
-          "status": "deprecated"
-        }
+        ]
       },
       "provenance": {
         "source": "https://developers.openai.com/api/docs/models/chatgpt-image-latest",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-01T05:52:27.128Z"
       }
     },
     {
@@ -5643,22 +5612,19 @@
       "modelId": "gpt-image-1-mini",
       "profile": {
         "name": "GPT Image 1 mini",
-        "summary": "A cost-efficient version of GPT Image 1",
-        "description": "A cost-efficient version of GPT Image 1. It is a natively multimodal language model that accepts both text and image inputs, and produces image outputs.",
+        "summary": "Retired image generation model",
+        "description": "OpenAI shut down gpt-image-1-mini on December 1, 2026. For the Image API, use GPT-Image-2.6 Sunburst or GPT-Image-2.6 Flare. For the Responses API, see the image generation tool guide. See the deprecation notice.",
         "inputModalities": [
           "text",
           "image"
         ],
         "outputModalities": [
           "image"
-        ],
-        "lifecycle": {
-          "status": "deprecated"
-        }
+        ]
       },
       "provenance": {
         "source": "https://developers.openai.com/api/docs/models/gpt-image-1-mini",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-01T05:52:27.128Z"
       }
     },
     {
@@ -5666,8 +5632,8 @@
       "modelId": "gpt-image-1.5",
       "profile": {
         "name": "GPT Image 1.5",
-        "summary": "Our previous image generation model",
-        "description": "GPT Image 1.5 is our previous image generation model, with better instruction following and adherence to prompts. Learn more in our GPT Image 1.5 usage guide.",
+        "summary": "Retired image generation model",
+        "description": "OpenAI shut down gpt-image-1.5 and its gpt-image-1.5-2025-12-16 snapshot on December 1, 2026. For the Image API, use GPT-Image-2.6 Sunburst or GPT-Image-2.6 Flare. For the Responses API, see the image generation tool guide. See the deprecation notice.",
         "inputModalities": [
           "text",
           "image"
@@ -5680,18 +5646,11 @@
         "structuredOutput": false,
         "features": [
           "inpainting"
-        ],
-        "price": {
-          "inputPerMillion": 5,
-          "outputPerMillion": 10
-        },
-        "lifecycle": {
-          "status": "deprecated"
-        }
+        ]
       },
       "provenance": {
         "source": "https://developers.openai.com/api/docs/models/gpt-image-1.5",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-01T05:52:27.128Z"
       }
     },
     {
