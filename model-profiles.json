@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T05:52:27.128Z",
+  "generatedAt": "2026-12-02T13:08:51.743Z",
   "entries": [
     {
       "provider": "anthropic",
@@ -525,46 +525,6 @@
     },
     {
       "provider": "gemini",
-      "modelId": "gemini-2.5-flash",
-      "profile": {
-        "name": "Gemini 2.5 Flash",
-        "description": "Gemini 2.5 Flash (gemini-2.5-flash) is deprecated and is no longer available to select in Google AI Studio (API access is limited to existing users until December 1, 2026). Effective December 1, 2026, all API requests to gemini-2.5-flash will automatically route to",
-        "inputModalities": [
-          "text",
-          "image",
-          "video",
-          "audio"
-        ],
-        "outputModalities": [
-          "text"
-        ],
-        "contextWindow": 1048576,
-        "maxOutputTokens": 65536,
-        "toolCalling": true,
-        "reasoning": true,
-        "structuredOutput": true,
-        "features": [
-          "code execution",
-          "context caching",
-          "file search",
-          "function calling",
-          "grounding with google maps",
-          "grounding with google search",
-          "structured outputs",
-          "thinking",
-          "url context",
-          "batch api",
-          "flex inference",
-          "priority inference"
-        ]
-      },
-      "provenance": {
-        "source": "https://aistudio.google.com/docs/models/gemini-2.5-flash",
-        "readAt": "2026-11-17T06:13:18.029Z"
-      }
-    },
-    {
-      "provider": "gemini",
       "modelId": "gemini-2.5-flash-image",
       "profile": {
         "name": "Gemini 2.5 Flash image (Nano Banana)",
@@ -597,7 +557,7 @@
       "modelId": "gemini-2.5-flash-lite",
       "profile": {
         "name": "Gemini 2.5 Flash-Lite",
-        "description": "To ensure reliable performance for everyone, we are limiting access to the 2.5 models to users who have actively used them in the past. gemini-2.5-flash-lite is not deprecated and will continue to be served until further notice through the API. For any new projects, use our latest models: 3.5 Flash-Lite or 3.8 Flash. This helps us maintain sufficient capacity for both ongoing legacy workflows and new applications.",
+        "description": "To ensure reliable performance for everyone, we are limiting access to the 2.5 models to users who have actively used them in the past. gemini-2.5-flash-lite is not deprecated and will continue to be served until further notice through the API. For any new projects, use our latest models: Gemini 4 Hydrogen or 3.5 Flash-Lite. This helps us maintain sufficient capacity for both ongoing legacy workflows and new applications.",
         "inputModalities": [
           "text",
           "image",
@@ -630,7 +590,7 @@
       },
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-02T13:08:51.743Z"
       }
     },
     {
@@ -688,47 +648,6 @@
       },
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/gemini-2.5-flash-preview-tts",
-        "readAt": "2026-11-17T06:13:18.029Z"
-      }
-    },
-    {
-      "provider": "gemini",
-      "modelId": "gemini-2.5-pro",
-      "profile": {
-        "name": "Gemini 2.5 Pro",
-        "description": "Gemini 2.5 Pro (gemini-2.5-pro) is deprecated and is no longer available to select in Google AI Studio (API access is limited to existing users until December 1, 2026). Effective December 1, 2026, all API requests to gemini-2.5-pro will automatically route to Gemini 3.8 Flash (gemini-3.8-flash) and be billed at Gemini 3.8 Flash rates. Before December 1, 2026, update your model string to gemini-3.8-flash and review the Gemini 3.8 Flash migration guide.",
-        "inputModalities": [
-          "audio",
-          "image",
-          "video",
-          "text",
-          "pdf"
-        ],
-        "outputModalities": [
-          "text"
-        ],
-        "contextWindow": 1048576,
-        "maxOutputTokens": 65536,
-        "toolCalling": true,
-        "reasoning": true,
-        "structuredOutput": true,
-        "features": [
-          "code execution",
-          "context caching",
-          "file search",
-          "function calling",
-          "grounding with google maps",
-          "grounding with google search",
-          "structured outputs",
-          "thinking",
-          "url context",
-          "batch api",
-          "flex inference",
-          "priority inference"
-        ]
-      },
-      "provenance": {
-        "source": "https://aistudio.google.com/docs/models/gemini-2.5-pro",
         "readAt": "2026-11-17T06:13:18.029Z"
       }
     },
@@ -1875,6 +1794,7 @@
           "reasoning",
           "text-to-text"
         ],
+        "parameters": 220490854016,
         "contextWindow": 262144,
         "inputModalities": [
           "text",
@@ -1890,7 +1810,7 @@
       },
       "provenance": {
         "source": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash",
-        "readAt": "2026-12-01T05:52:27.128Z"
+        "readAt": "2026-12-02T13:08:51.743Z"
       }
     },
     {
@@ -4952,13 +4872,13 @@
           "tool_search"
         ],
         "price": {
-          "inputPerMillion": 4,
-          "outputPerMillion": 20
+          "inputPerMillion": 5,
+          "outputPerMillion": 30
         }
       },
       "provenance": {
         "source": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-02T13:08:51.743Z"
       }
     },
     {
@@ -5776,8 +5696,8 @@
       "modelId": "gpt-live-1",
       "profile": {
         "name": "GPT-Live-1",
-        "summary": "Our premier model for natural, expressive voice conversations with smooth interruption handling.",
-        "description": "GPT-Live-1 is a full-duplex voice model for real-time conversations. It can listen and speak at the same time, and delegate reasoning and tool use to a backend agent.",
+        "summary": "Full-duplex voice model for natural conversations with smooth interruption handling.",
+        "description": "This model shuts down on June 1, 2027. Migrate to GPT-Live-1.1 before then.",
         "inputModalities": [
           "audio",
           "text"
@@ -5792,11 +5712,14 @@
         "features": [
           "streaming",
           "function_calling"
-        ]
+        ],
+        "lifecycle": {
+          "status": "deprecated"
+        }
       },
       "provenance": {
         "source": "https://developers.openai.com/api/docs/models/gpt-live-1",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-02T13:08:51.743Z"
       }
     },
     {
@@ -5996,7 +5919,7 @@
       "profile": {
         "name": "GPT-Realtime-2",
         "summary": "Reasoning model with tool use",
-        "description": "GPT-Realtime-2 is our most capable realtime voice model. It supports speech-to-speech interactions with configurable reasoning effort, stronger instruction following, and more reliable tool use for complex voice-agent workflows.",
+        "description": "This model shuts down on June 1, 2027. Migrate to GPT-Realtime-2.1 before then.",
         "inputModalities": [
           "text",
           "audio",
@@ -6019,11 +5942,14 @@
         "price": {
           "inputPerMillion": 4,
           "outputPerMillion": 24
+        },
+        "lifecycle": {
+          "status": "deprecated"
         }
       },
       "provenance": {
         "source": "https://developers.openai.com/api/docs/models/gpt-realtime-2",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-02T13:08:51.743Z"
       }
     },
     {
