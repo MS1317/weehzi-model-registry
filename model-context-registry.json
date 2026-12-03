@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "registryVersion": "2026-11-24.1",
-  "generatedAt": "2026-11-24T23:56:19.137Z",
+  "registryVersion": "2026-12-03.1",
+  "generatedAt": "2026-12-03T17:21:30.866Z",
   "entries": [
     {
       "provider": "openai",
@@ -933,6 +933,15 @@
       "provenance": {
         "source": "https://build.nvidia.com/stepfun-ai/step-5-preview",
         "verifiedAt": "2026-11-08T21:35:37.329Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "thinkingmachines/inkling-2-small",
+      "contextWindow": 1048576,
+      "provenance": {
+        "source": "https://build.nvidia.com/thinkingmachines/inkling-2-small",
+        "verifiedAt": "2026-12-03T17:21:30.866Z"
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T13:08:51.743Z",
+  "generatedAt": "2026-12-03T17:21:38.385Z",
   "entries": [
     {
       "provider": "anthropic",
@@ -1082,7 +1082,7 @@
       "modelId": "gemini-3.5-live-translate-preview",
       "profile": {
         "name": "Gemini 3.5 Live translate",
-        "description": "Gemini 3.5 Live Translate is our low-latency, audio-to-audio model optimized for real-time translation of spoken conversations. It enables seamless, bidirectional translation with high accuracy and natural voice output.",
+        "description": "(gemini-4-live-translate) is now available with roughly half the initial wait time, over 2,000 selectable preset voices, and improved echo handling. See the migration guide.",
         "inputModalities": [
           "audio (speech)"
         ],
@@ -1103,7 +1103,7 @@
       },
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/gemini-3.5-live-translate-preview",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-03T17:21:38.385Z"
       }
     },
     {
@@ -1281,7 +1281,7 @@
       "modelId": "gemini-3.8-live",
       "profile": {
         "name": "Gemini 3.8 Live",
-        "description": "Gemini 3.8 Live (gemini-3.8-live) is the default option for low-latency, audio-to-audio voice agent experiences and real-time dialogue without reasoning-induced delays. It supports interleaved reasoning, asynchronous and synchronous function calling, full-session client content updates, and built-in proactive audio.",
+        "description": "Gemini 4 Live (gemini-4-live) is now available with over 3x faster Time to First Audio, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. See the migration guide.",
         "inputModalities": [
           "text",
           "image",
@@ -1306,7 +1306,7 @@
       },
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/gemini-3.8-live",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-03T17:21:38.385Z"
       }
     },
     {
@@ -1314,7 +1314,7 @@
       "modelId": "gemini-3.8-live-extended-thinking",
       "profile": {
         "name": "Gemini 3.8 Live Extended Thinking",
-        "description": "Gemini 3.8 Live Extended Thinking (gemini-3.8-live-extended-thinking) is our high-reasoning audio-to-audio Live API model for complex, multi-step problem solving during real-time voice interactions. It processes configurable background reasoning (low, medium, high), thought summaries, and asynchronous tool calls while streaming continuous audio responses.",
+        "description": "Gemini 4 Live (gemini-4-live) is now available, unifying fast default mode and configurable thinking levels (LOW, MEDIUM, HIGH) on a single endpoint. See the migration guide.",
         "inputModalities": [
           "text",
           "image",
@@ -1339,7 +1339,7 @@
       },
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-03T17:21:38.385Z"
       }
     },
     {
@@ -1347,7 +1347,7 @@
       "modelId": "gemini-4-argon",
       "profile": {
         "name": "Gemini 4 Argon",
-        "description": "Gemini 4 Argon (gemini-4-argon) is our efficient Gemini 4 frontier reasoning model. It delivers Gemini 4 intelligence with faster responses and lower token spend per turn compared to Gemini 4 Carbon across complex coding, agentic, math, and science tasks. Like Carbon, it supports a unified 1M-token context window and long decode up to 1M tokens.",
+        "description": "Gemini 4 Argon (gemini-4-argon) is deprecated. Effective December 15, 2026, it will no longer be available to select in Google AI Studio. API requests to gemini-4-argon will automatically route to Gemini 4 Carbon (gemini-4-carbon) at Gemini 4 Carbon rates.",
         "inputModalities": [
           "text",
           "image",
@@ -1383,7 +1383,7 @@
       },
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/gemini-4-argon",
-        "readAt": "2026-11-19T22:41:17.258Z"
+        "readAt": "2026-12-03T17:21:38.385Z"
       }
     },
     {
@@ -1472,6 +1472,68 @@
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
         "readAt": "2026-11-20T22:16:14.554Z"
+      }
+    },
+    {
+      "provider": "gemini",
+      "modelId": "gemini-4-live",
+      "profile": {
+        "name": "Gemini 4 Live",
+        "description": "Gemini 4 Live (gemini-4-live) is a unified real-time audio model on the Gemini Live API. It runs fast voice conversations by default and adds deeper reasoning on the same endpoint when you set thinking_level.",
+        "inputModalities": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "outputModalities": [
+          "text",
+          "audio"
+        ],
+        "contextWindow": 131072,
+        "maxOutputTokens": 65536,
+        "toolCalling": true,
+        "reasoning": true,
+        "structuredOutput": false,
+        "features": [
+          "audio generation",
+          "function calling",
+          "grounding with google search",
+          "live api",
+          "thinking"
+        ]
+      },
+      "provenance": {
+        "source": "https://aistudio.google.com/docs/models/gemini-4-live",
+        "readAt": "2026-12-03T17:21:38.385Z"
+      }
+    },
+    {
+      "provider": "gemini",
+      "modelId": "gemini-4-live-translate",
+      "profile": {
+        "name": "Gemini 4 Live Translate",
+        "description": "Gemini 4 Live Translate (gemini-4-live-translate) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds.",
+        "inputModalities": [
+          "audio (speech)"
+        ],
+        "outputModalities": [
+          "audio (translated speech)",
+          "text (transcript)"
+        ],
+        "contextWindow": 16384,
+        "toolCalling": false,
+        "reasoning": false,
+        "structuredOutput": false,
+        "features": [
+          "audio generation",
+          "live api",
+          "live translation"
+        ]
+      },
+      "provenance": {
+        "source": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
+        "readAt": "2026-12-03T17:21:38.385Z"
       }
     },
     {
@@ -2218,6 +2280,30 @@
       }
     },
     {
+      "provider": "nvidia",
+      "modelId": "thinkingmachines/inkling-2-small",
+      "profile": {
+        "name": "Inkling 2 Small",
+        "summary": "Inkling 2 Small from Thinking Machines.",
+        "description": "Inkling 2 Small is a multimodal model developed by Thinking Machines Lab, Inc. for reasoning, coding, visual understanding, and agentic workflows, with 594B total parameters and 17B active parameters. It accepts text and image inputs and produces text, with adjustable reasoning effort.",
+        "contextWindow": 1048576,
+        "inputModalities": [
+          "text",
+          "image"
+        ],
+        "outputModalities": [
+          "text"
+        ],
+        "toolCalling": true,
+        "structuredOutput": true,
+        "reasoning": true
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/thinkingmachines/inkling-2-small",
+        "readAt": "2026-12-03T17:21:38.385Z"
+      }
+    },
+    {
       "provider": "ollama",
       "modelId": "beam",
       "profile": {
@@ -2430,6 +2516,30 @@
       "provenance": {
         "source": "https://ollama.com/library/glm-5.3-flash",
         "readAt": "2026-11-17T06:13:18.029Z"
+      }
+    },
+    {
+      "provider": "ollama",
+      "modelId": "glm-5.4",
+      "profile": {
+        "summary": "GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.",
+        "parameters": 744000000000,
+        "inputModalities": [
+          "text",
+          "image"
+        ],
+        "toolCalling": true,
+        "reasoning": true,
+        "features": [
+          "completion",
+          "thinking",
+          "tools",
+          "vision"
+        ]
+      },
+      "provenance": {
+        "source": "https://ollama.com/library/glm-5.4",
+        "readAt": "2026-12-03T17:21:38.385Z"
       }
     },
     {
