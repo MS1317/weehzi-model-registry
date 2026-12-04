@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:21:38.385Z",
+  "generatedAt": "2026-12-04T13:47:39.737Z",
   "entries": [
     {
       "provider": "anthropic",
@@ -2420,6 +2420,29 @@
       "provenance": {
         "source": "https://ollama.com/library/deepseek-v4.1-flash",
         "readAt": "2026-11-17T06:13:18.029Z"
+      }
+    },
+    {
+      "provider": "ollama",
+      "modelId": "ergo",
+      "profile": {
+        "summary": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
+        "parameters": 1100000000000,
+        "contextWindow": 1048576,
+        "inputModalities": [
+          "text"
+        ],
+        "toolCalling": true,
+        "reasoning": true,
+        "features": [
+          "completion",
+          "thinking",
+          "tools"
+        ]
+      },
+      "provenance": {
+        "source": "https://ollama.com/library/ergo",
+        "readAt": "2026-12-04T13:47:39.737Z"
       }
     },
     {
