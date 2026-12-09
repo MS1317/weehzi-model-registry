@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:34:25.149Z",
+  "generatedAt": "2026-12-09T01:20:37.895Z",
   "entries": [
     {
       "provider": "anthropic",
@@ -1655,7 +1655,7 @@
       "modelId": "gemini-nano-banana-2.1",
       "profile": {
         "name": "Gemini Nano Banana 2.1",
-        "description": "Gemini Nano Banana 2.1 (gemini-nano-banana-2.1) is the latest high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro).",
+        "description": "Gemini Nano Banana 2.1 (gemini-nano-banana-2.1) is a high-efficiency image generation and conversational editing model. An update to Nano Banana 2 (Gemini 3.1 Flash Image), it maintains Flash-level speed and cost efficiency while delivering significant improvements in visual quality, prompt adherence, multi-turn character consistency, and text rendering. It serves as the more efficient counterpart to Gemini 3 Pro Image (Nano Banana Pro). For new projects that need native alpha transparency, layer decomposition, or object segmentation, use Gemini Nano Banana 3 (gemini-nano-banana-3).",
         "inputModalities": [
           "text",
           "image",
@@ -1680,7 +1680,39 @@
       },
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-09T01:20:37.895Z"
+      }
+    },
+    {
+      "provider": "gemini",
+      "modelId": "gemini-nano-banana-3",
+      "profile": {
+        "name": "Gemini Nano Banana 3",
+        "description": "Gemini Nano Banana 3 (gemini-nano-banana-3) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation. The model supports 1K, 2K, 4K, and 8K output on the Interactions API and the generateContent API.",
+        "inputModalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "outputModalities": [
+          "image",
+          "text"
+        ],
+        "contextWindow": 131072,
+        "maxOutputTokens": 65536,
+        "toolCalling": false,
+        "reasoning": true,
+        "structuredOutput": false,
+        "features": [
+          "grounding with google search",
+          "image generation",
+          "thinking",
+          "batch api"
+        ]
+      },
+      "provenance": {
+        "source": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+        "readAt": "2026-12-09T01:20:37.895Z"
       }
     },
     {
@@ -1809,14 +1841,14 @@
       "modelId": "lyria-realtime-exp",
       "profile": {
         "name": "Lyria RealTime experimental",
-        "description": "An experimental engine for high-fidelity musical synthesis, offering innovative capabilities for generating and transforming audio content. Lyria RealTime is best for AI-assisted songwriting, unique instrumental generation, and creative audio workflows that require deep control over melody and rhythm, with no vocals.",
+        "description": "Lyria RealTime (lyria-realtime-exp) is deprecated and will shut down on December 15, 2026. Starting on that date, it will no longer be available in the Gemini API or Google AI Studio. API requests won't automatically reroute. Live Music sessions will fail with WebSocket close errors, and REST calls to lyria-realtime-exp will return HTTP 4xx errors.",
         "outputModalities": [
           "audio (raw 16-bit pcm)"
         ]
       },
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/lyria-realtime-exp",
-        "readAt": "2026-11-17T06:13:18.029Z"
+        "readAt": "2026-12-09T01:20:37.895Z"
       }
     },
     {
