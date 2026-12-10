@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T01:20:37.895Z",
+  "generatedAt": "2026-12-10T18:29:44.411Z",
   "entries": [
     {
       "provider": "anthropic",
@@ -1111,7 +1111,7 @@
       "modelId": "gemini-3.5-transcribe",
       "profile": {
         "name": "Gemini 3.5 Transcribe",
-        "description": "Gemini 3.5 Transcribe is a speech-to-text model based on Gemini's audio understanding capabilities. It provides low-latency, accurate transcription with utterance-based language detection, speaker diarization, word-level timestamps, Smart transcription (including voice editing), and custom vocabulary speech biasing.",
+        "description": "Gemini Transcribe 1 (gemini-transcribe-1) and Gemini Transcribe Live 1 (gemini-transcribe-live-1) are now available. See the Gemini Transcribe 1 and",
         "inputModalities": [
           "audio (up to 1 hour)"
         ],
@@ -1131,7 +1131,7 @@
       },
       "provenance": {
         "source": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
-        "readAt": "2026-11-18T11:53:56.570Z"
+        "readAt": "2026-12-10T18:29:44.411Z"
       }
     },
     {
@@ -1740,6 +1740,68 @@
     },
     {
       "provider": "gemini",
+      "modelId": "gemini-transcribe-1",
+      "profile": {
+        "name": "Gemini Transcribe 1",
+        "description": "Gemini Transcribe 1 (gemini-transcribe-1) transcribes pre-recorded audio up to 8 hours long across up to 93 languages. It supports word-level timestamps, speaker diarization (up to 8 speakers), custom vocabulary (up to 1,000 terms), and Smart transcription with voice editing.",
+        "inputModalities": [
+          "audio (up to 8 hours)"
+        ],
+        "outputModalities": [
+          "text",
+          "word annotations (timestamp",
+          "speaker labels)"
+        ],
+        "contextWindow": 1048576,
+        "maxOutputTokens": 262144,
+        "toolCalling": false,
+        "reasoning": false,
+        "features": [
+          "audio transcription",
+          "speaker diarization",
+          "word-level timestamps",
+          "custom vocabulary",
+          "smart transcription"
+        ]
+      },
+      "provenance": {
+        "source": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+        "readAt": "2026-12-10T18:29:44.411Z"
+      }
+    },
+    {
+      "provider": "gemini",
+      "modelId": "gemini-transcribe-live-1",
+      "profile": {
+        "name": "Gemini Transcribe Live 1",
+        "description": "Gemini Transcribe Live 1 (gemini-transcribe-live-1) provides real-time streaming speech-to-text over the Gemini Live API. It streams interim and finalized transcripts across 88 languages, supports 8 kHz and 16 kHz PCM audio, and includes custom vocabulary, Smart transcription, and multi-turn voice editing.",
+        "inputModalities": [
+          "streaming audio (raw 16-bit pcm",
+          "including 8 khz",
+          "16 khz)"
+        ],
+        "outputModalities": [
+          "streaming text transcripts (interim",
+          "finalized)"
+        ],
+        "contextWindow": 32768,
+        "maxOutputTokens": 8192,
+        "toolCalling": false,
+        "reasoning": false,
+        "features": [
+          "live transcription",
+          "live api",
+          "custom vocabulary",
+          "smart transcription"
+        ]
+      },
+      "provenance": {
+        "source": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
+        "readAt": "2026-12-10T18:29:44.411Z"
+      }
+    },
+    {
+      "provider": "gemini",
       "modelId": "genie-4",
       "profile": {
         "name": "Genie 4",
@@ -2321,11 +2383,47 @@
     },
     {
       "provider": "nvidia",
+      "modelId": "thinkingmachines/inkling-2-mini",
+      "profile": {
+        "name": "Inkling 2 Mini",
+        "summary": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.",
+        "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. Thinking Machines Lab released the model on November 20, 2026.",
+        "labels": [
+          "conversational",
+          "image-text-to-text",
+          "moe"
+        ],
+        "parameters": 26400000000,
+        "contextWindow": 1048576,
+        "inputModalities": [
+          "text",
+          "image"
+        ],
+        "outputModalities": [
+          "text"
+        ],
+        "toolCalling": true,
+        "structuredOutput": true,
+        "reasoning": true
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/thinkingmachines/inkling-2-mini",
+        "readAt": "2026-12-10T18:29:44.411Z"
+      }
+    },
+    {
+      "provider": "nvidia",
       "modelId": "thinkingmachines/inkling-2-small",
       "profile": {
         "name": "Inkling 2 Small",
-        "summary": "Inkling 2 Small from Thinking Machines.",
+        "summary": "Inkling 2 Small is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.",
         "description": "Inkling 2 Small is a multimodal model developed by Thinking Machines Lab, Inc. for reasoning, coding, visual understanding, and agentic workflows, with 594B total parameters and 17B active parameters. It accepts text and image inputs and produces text, with adjustable reasoning effort.",
+        "labels": [
+          "conversational",
+          "image-text-to-text",
+          "moe"
+        ],
+        "parameters": 594000000000,
         "contextWindow": 1048576,
         "inputModalities": [
           "text",
@@ -2340,7 +2438,7 @@
       },
       "provenance": {
         "source": "https://build.nvidia.com/thinkingmachines/inkling-2-small",
-        "readAt": "2026-12-03T17:21:38.385Z"
+        "readAt": "2026-12-10T18:29:44.411Z"
       }
     },
     {
