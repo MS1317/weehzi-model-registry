@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "registryVersion": "2026-12-10.1",
-  "generatedAt": "2026-12-10T18:29:33.258Z",
+  "registryVersion": "2026-12-11.1",
+  "generatedAt": "2026-12-11T19:47:09.269Z",
   "entries": [
     {
       "provider": "openai",
@@ -584,6 +584,16 @@
       "provenance": {
         "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
         "verifiedAt": "2026-11-17T22:57:40.379Z"
+      }
+    },
+    {
+      "provider": "openai",
+      "modelId": "gpt-6.3-astra",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "provenance": {
+        "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "verifiedAt": "2026-12-11T19:47:09.269Z"
       }
     },
     {
