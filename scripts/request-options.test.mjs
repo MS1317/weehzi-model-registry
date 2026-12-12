@@ -68,3 +68,42 @@ test("merge: a page that fails or stops stating settings keeps the old entry; a 
   assert.deepEqual(report.removed, ["gone"]);
   assert.deepEqual(report.kept.map((item) => item.modelId), ["b"]);
 });
+
+// OpenRouter: trimmed copies of real entries of GET https://openrouter.ai/api/v1/models, read on 2026-12-13.
+test("OpenRouter: levels turned least-first, its default level, and only the sampling values it states", async () => {
+  const { readOpenRouterModel } = await import("./request-options/openrouter-request-options.mjs");
+  const gpt = { id: "openai/gpt-5.5", default_parameters: { temperature: null, top_p: null }, reasoning: { mandatory: false, supported_efforts: ["xhigh", "high", "medium", "low", "none"], default_effort: "medium" } };
+  assert.deepEqual(readOpenRouterModel(gpt), {
+    kind: "options",
+    source: "https://openrouter.ai/api/v1/models",
+    options: { reasoningEffort: { field: "reasoning.effort", values: ["none", "low", "medium", "high", "xhigh"], default: "medium" } },
+  });
+  const deepseek = { id: "deepseek/deepseek-v3.2", default_parameters: { temperature: 1, top_p: 0.95, top_k: null }, reasoning: { mandatory: false, default_enabled: false } };
+  assert.deepEqual(readOpenRouterModel(deepseek).options, { sampling: { temperature: 1, top_p: 0.95 } });
+  assert.deepEqual(readOpenRouterModel({ id: "x/plain", default_parameters: {}, reasoning: { supported_efforts: null } }), { kind: "none" });
+  assert.equal(readOpenRouterModel({ id: "x/odd", reasoning: { supported_efforts: ["High", "low"] } }).kind, "failed");
+});
+
+test("OpenRouter: one read of the list gives every model it can take, and skips ids the file refuses", async () => {
+  const { loadOpenRouterRequestOptions } = await import("./request-options/openrouter-request-options.mjs");
+  const list = { data: [
+    { id: "openai/gpt-5.5", reasoning: { supported_efforts: ["high", "low"], default_effort: "high" } },
+    { id: "~google/gemini-flash-latest", reasoning: { supported_efforts: ["high", "low"] } },
+    { id: "meta/plain", default_parameters: {} },
+  ] };
+  const fakeFetch = async () => new Response(JSON.stringify(list), { status: 200 });
+  const { ids, readings, skipped } = await loadOpenRouterRequestOptions(fakeFetch, 1000);
+  assert.deepEqual(ids, ["openai/gpt-5.5", "meta/plain"]);
+  assert.deepEqual(skipped, ["~google/gemini-flash-latest"]);
+  assert.equal(readings.get("openai/gpt-5.5").kind, "options");
+  assert.equal(readings.get("meta/plain").kind, "none");
+  await assert.rejects(loadOpenRouterRequestOptions(async () => new Response("{}", { status: 200 }), 1000), /no data array/);
+});
+
+test("the file takes a level in NVIDIA's or OpenRouter's field and refuses any other", () => {
+  const entry = (field) => ({ provider: "openrouter", modelId: "openai/gpt-5.5", options: { reasoningEffort: { field, values: ["low", "high"] } }, provenance: { source: "https://openrouter.ai/api/v1/models", readAt: "2026-12-13T10:00:00.000Z" } });
+  const file = (field) => ({ schemaVersion: 1, generatedAt: "2026-12-13T10:00:00.000Z", entries: [entry(field)] });
+  assert.deepEqual(checkRequestOptions(file("reasoning.effort")), []);
+  assert.deepEqual(checkRequestOptions(file("reasoning_effort")), []);
+  assert.equal(checkRequestOptions(file("max_tokens")).length, 1);
+});

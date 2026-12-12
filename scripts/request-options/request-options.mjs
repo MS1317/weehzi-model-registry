@@ -1,6 +1,6 @@
 /**
  * The request settings file, model-request-options.json: what each provider publishes about how to call each model
- * (the sampling values its own example requests use, and the thinking levels its API takes), one entry per exact
+ * (the sampling values it recommends, and the thinking levels its API takes, least thinking first), one entry per exact
  * provider and model id. Weehzi sends these with every request to the model and offers exactly these thinking levels
  * (packages/shared/src/model-request-options.ts in Weehzi).
  *
@@ -9,16 +9,23 @@
  *
  * Every rule here matches Weehzi's own check, so the job writes nothing that Weehzi would refuse.
  */
-import { EFFORT_FIELD, SAMPLING_FIELDS } from "./nvidia-request-options.mjs";
-
 export const REQUEST_OPTIONS_SCHEMA_VERSION = 1;
+/** The sampling settings a provider may publish for a model (the OpenAI-style request fields). */
+export const SAMPLING_FIELDS = ["temperature", "top_p", "top_k", "min_p", "presence_penalty", "frequency_penalty", "repetition_penalty"];
+/**
+ * The request fields a level may go in: NVIDIA's top-level `reasoning_effort`, OpenRouter's `reasoning.effort` (a dot is one
+ * level of nesting). Weehzi allows only these (MODEL_REQUEST_EFFORT_FIELDS), so the file never steers another field.
+ */
+export const EFFORT_FIELDS = ["reasoning_effort", "reasoning.effort"];
+export const LEVEL_NAME = /^[a-z][a-z0-9_-]*$/;
+export const MAX_LEVELS = 12;
+export const MAX_LEVEL_LENGTH = 40;
 const TOP_KEYS = ["schemaVersion", "generatedAt", "entries"];
 const ENTRY_KEYS = ["provider", "modelId", "options", "provenance"];
 const OPTION_KEYS = ["sampling", "reasoningEffort"];
 const EFFORT_KEYS = ["field", "values", "default"];
 const PROVIDER_ID = /^[a-z0-9][a-z0-9._-]*$/;
-const MODEL_ID = /^[A-Za-z0-9][A-Za-z0-9._:/+@-]*$/;
-const LEVEL = /^[a-z][a-z0-9_-]*$/;
+export const MODEL_ID = /^[A-Za-z0-9][A-Za-z0-9._:/+@-]*$/;
 
 const isText = (value, max) => typeof value === "string" && value.length > 0 && value.length <= max && value.trim() === value;
 
@@ -38,9 +45,9 @@ function checkOptions(options, at, errors) {
     const effort = options.reasoningEffort;
     if (!effort || typeof effort !== "object" || Array.isArray(effort)) return errors.push(`${at}.reasoningEffort must be an object`);
     for (const key of Object.keys(effort)) if (!EFFORT_KEYS.includes(key)) errors.push(`${at}.reasoningEffort has unknown field "${key}"`);
-    if (effort.field !== EFFORT_FIELD) errors.push(`${at}.reasoningEffort.field must be "${EFFORT_FIELD}"`);
+    if (!EFFORT_FIELDS.includes(effort.field)) errors.push(`${at}.reasoningEffort.field must be one of ${EFFORT_FIELDS.join(", ")}`);
     const values = effort.values;
-    if (!Array.isArray(values) || values.length === 0 || values.length > 12 || !values.every((value) => isText(value, 40) && LEVEL.test(value)) || new Set(values).size !== values.length) {
+    if (!Array.isArray(values) || values.length === 0 || values.length > MAX_LEVELS || !values.every((value) => isText(value, MAX_LEVEL_LENGTH) && LEVEL_NAME.test(value)) || new Set(values).size !== values.length) {
       errors.push(`${at}.reasoningEffort.values must be a short list of distinct level names`);
     } else if (effort.default !== undefined && !values.includes(effort.default)) {
       errors.push(`${at}.reasoningEffort.default must be one of its values`);

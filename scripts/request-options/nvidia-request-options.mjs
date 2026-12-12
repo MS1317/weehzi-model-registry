@@ -12,11 +12,10 @@
  * no entry.
  */
 import { nvidiaModelPageUrl, readPageRows } from "../nvidia-build-catalog.mjs";
+import { SAMPLING_FIELDS } from "./request-options.mjs";
 
 const DATA_ROWS = "text/x-component";
 const CHAT_PATH = "/chat/completions";
-/** The sampling settings of the OpenAI-style request NVIDIA's API takes. */
-export const SAMPLING_FIELDS = ["temperature", "top_p", "top_k", "min_p", "presence_penalty", "frequency_penalty", "repetition_penalty"];
 /** The request field NVIDIA's API describes for a model's thinking level. */
 export const EFFORT_FIELD = "reasoning_effort";
 

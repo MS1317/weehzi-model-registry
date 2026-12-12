@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T14:04:46.490Z",
+  "generatedAt": "2026-12-12T23:22:33.801Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -210,6 +210,5618 @@
       "provenance": {
         "source": "https://build.nvidia.com/thinkingmachines/inkling-2-small",
         "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "aion-labs/aion-3.5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "aion-labs/aion-3.5-mini",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-fable-5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-fable-5:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-fable-5.1",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-fable-5.1:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-fable-5.2",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-fable-5.2:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-haiku-5.5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-haiku-5.5:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-mythos-5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-mythos-5.1",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-mythos-5.2",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-4.6",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-4.6:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-4.7",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-4.7:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-4.8",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-4.8:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-5:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-5.5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-5.5:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-sonnet-4.5",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 1
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-sonnet-4.6",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-sonnet-4.6:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-sonnet-5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-sonnet-5:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-sonnet-5.5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-sonnet-5.5:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "baidu/ernie-5.5-flash-preview",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "baidu/ernie-light-dt-1.0-intl",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "bytedance-seed/seed-2.0-lite",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "bytedance-seed/seed-2.0-mini",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v3.2",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v3.2-exp",
+      "options": {
+        "sampling": {
+          "temperature": 0.6,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4-flash-0731",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4-flash-0731:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4-flash-vision-exp",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4-pro",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 1
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4-pro-0813",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 1
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4.1-flash-1017",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4.1-flash-1017:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4.1-flash:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "fireworks/ember-1",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3-flash-preview",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3-flash-preview:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-flash-image",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-flash-image-preview",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-flash-lite",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-flash-lite-image",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-flash-lite-image:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-flash-lite-preview",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-flash-lite:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-pro-preview",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-pro-preview-customtools",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.1-pro-preview:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.5-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.5-flash-lite",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.5-flash-lite:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.5-flash:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.6-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.6-flash:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.7-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.7-flash:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.8-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-3.8-flash:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-4-argon",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-4-argon:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-4-carbon",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-4-carbon:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-4-hydrogen",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-4-hydrogen:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-4-neon",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-4-neon:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-nano-banana-2.1",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-nano-banana-2.1:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-nano-banana-3",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "high"
+          ],
+          "default": "minimal"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-omni-1.1-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high"
+          ],
+          "default": "low"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-omni-1.2-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high"
+          ],
+          "default": "low"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemma-4-26b-a4b-it:free",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemma-4-26b-a4b-it:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemma-4-31b-it",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemma-4-31b-it:free",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemma-4-31b-it:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "ibm-granite/granite-4.2-8b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "liquid/lfm-2.5-24b-a2b",
+      "options": {
+        "sampling": {
+          "temperature": 0.1,
+          "top_k": 50,
+          "repetition_penalty": 1.05
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "liquid/lfm-3-1.7b",
+      "options": {
+        "sampling": {
+          "temperature": 0.1,
+          "top_k": 50,
+          "repetition_penalty": 1.1
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "liquid/lfm-3-1.7b:free",
+      "options": {
+        "sampling": {
+          "temperature": 0.1,
+          "top_k": 50,
+          "repetition_penalty": 1.1
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-ember",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-ember-1.1:free",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-glimmer-30b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-glimmer-30b:batch",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-spark-1.1",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-spark-1.2",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-spark-1.2-contributor",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-spark-1.3",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-spark-1.3-contributor",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-spark-open",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-wonder",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "minimax/minimax-m2.5",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "minimax/minimax-m2.7",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "minimax/minimax-m3",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "minimax/minimax-m3:batch",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "minimax/minimax-m3.1-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "minimax/minimax-m4",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/codestral-2508",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/codestral-2508:batch",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/ministral-14b-2512",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/ministral-3b-2512",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/ministral-8b-2512",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/ministral-8b-2512:batch",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-large-2512",
+      "options": {
+        "sampling": {
+          "temperature": 0.0645
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-large-2512:batch",
+      "options": {
+        "sampling": {
+          "temperature": 0.0645
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-large-4-0",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-medium-3-5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-medium-3-5:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-nemo",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-small-24b-instruct-2501",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-small-2603",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-small-2603:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-small-3.1-24b-instruct",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/mistral-small-3.2-24b-instruct",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "mistralai/voxtral-small-24b-2507",
+      "options": {
+        "sampling": {
+          "temperature": 0.2,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "moonshotai/kimi-k3",
+      "options": {
+        "sampling": {
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "moonshotai/kimi-k3:batch",
+      "options": {
+        "sampling": {
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "moonshotai/kimi-k3.1-pro",
+      "options": {
+        "sampling": {
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "moonshotai/kimi-k3.1-pro:batch",
+      "options": {
+        "sampling": {
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "options": {
+        "sampling": {
+          "temperature": 0.6,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "nvidia/nemotron-3-super-120b-a12b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "medium",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "medium",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5-mini",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5-nano",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.1",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.1-codex",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.1-codex-max",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.1-codex-mini",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.1:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.2",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.2-codex",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.2-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.2-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.2:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.3-codex",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.4",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.4-image-2",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.4-mini",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.4-mini:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.4-nano",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.4-nano:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.4-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.4-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.4:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.5-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.5-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.5:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-cyber",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-luna",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-luna-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-luna-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-luna:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-sol",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-sol-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-sol-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-sol:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-terra",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-terra-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-terra-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-5.6-terra:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-astra",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-astra-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-astra-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-astra:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-luna",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-luna-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-luna-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-luna:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-sol",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-sol-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-sol-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6-sol:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.1-sol",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.1-sol-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.1-sol-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.1-sol:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.1-terra",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.1-terra-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.1-terra-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.1-terra:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.2-astra",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.2-astra-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.2-astra-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.2-astra:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.2-sol",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.2-sol-pro",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.2-sol-pro:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.2-sol:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.3-astra",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-6.3-astra:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-oss-120b",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-oss-120b:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-oss-20b",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-oss-20b:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "particle-ai/particle-1",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "perceptron/perceptron-mk1.5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "prism-ml/ternary-bonsai-2-27b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "medium",
+            "xhigh"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "prism-ml/ternary-bonsai-2-9b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3-coder-next",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3-vl-235b-a22b-instruct",
+      "options": {
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.8
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3-vl-30b-a3b-instruct",
+      "options": {
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "repetition_penalty": 1
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3-vl-8b-instruct",
+      "options": {
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.8
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.5-122b-a10b",
+      "options": {
+        "sampling": {
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.5-27b",
+      "options": {
+        "sampling": {
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.5-27b:tee",
+      "options": {
+        "sampling": {
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.5-35b-a3b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.5-397b-a17b",
+      "options": {
+        "sampling": {
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.6-35b-a3b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.8-2.4t-a95b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.8-27b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "xhigh"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.8-27b:batch",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "xhigh"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.8-27b:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "xhigh"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.8-max-0902",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.8-max-0902:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3.8-max-prime",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen4-35b-a3b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen4-35b-a3b:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen4-max",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "radixark/daisyrose-27b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 20
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "xhigh"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "reflection/beam-1.0-501b-a23b",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "sakana/fugu-max",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "sakana/fugu-ultra",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "sakana/fugu-ultra-v2",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "xhigh"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "sakana/sakana-namazu",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "stepfun/step-3.7-flash",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "stepfun/step-5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "tencent/hy4",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "thinkingmachines/inkling",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "thinkingmachines/inkling-2-mini",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "thinkingmachines/inkling-2-mini:tee",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "thinkingmachines/inkling-2-small",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "thinkingmachines/inkling-small",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "thinkingmachines/inkling-small:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "upstage/solar-mini-4-5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "upstage/solar-pro-4-contributor",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "upstage/solar-pro4",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "x-ai/grok-4.20-multi-agent",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "x-ai/grok-4.3",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "low"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "x-ai/grok-4.3:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "low"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "x-ai/grok-4.5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "x-ai/grok-4.6",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "x-ai/grok-4.6:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "x-ai/grok-4.7",
+      "options": {
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "x-ai/grok-4.7:batch",
+      "options": {
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "xiaomi/mimo-v2.6-flash",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "frequency_penalty": 0
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "xiaomi/mimo-v2.6-flash-mopd",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "frequency_penalty": 0
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "xiaomi/mimo-v2.6-pro",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "frequency_penalty": 0
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "frequency_penalty": 0
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-4.5",
+      "options": {
+        "sampling": {
+          "temperature": 0.75
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-4.5-air",
+      "options": {
+        "sampling": {
+          "temperature": 0.75
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-4.5v",
+      "options": {
+        "sampling": {
+          "temperature": 0.75
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-4.6",
+      "options": {
+        "sampling": {
+          "temperature": 0.6
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-4.6v",
+      "options": {
+        "sampling": {
+          "temperature": 0.8,
+          "top_p": 0.6
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-4.7",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-4.7-flash",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5-turbo",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.1",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.1:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.2",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3-flash",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3-flash:batch",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3-flash:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3-flashx",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3-flashx-legal",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3-prime",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3:batch",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.4",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5v-turbo",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-12T23:22:33.801Z"
       }
     }
   ]

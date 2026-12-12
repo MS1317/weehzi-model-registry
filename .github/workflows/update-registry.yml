@@ -3,8 +3,9 @@ name: Update registry
 # Reads the context sizes NVIDIA publishes on build.nvidia.com and OpenAI publishes on developers.openai.com, and
 # publishes model-context-registry.json when one changed (scripts/update-registry.mjs). It also reads what NVIDIA,
 # OpenAI, Anthropic, Google and Ollama say about each model on their own sites and publishes model-profiles.json
-# (scripts/update-profiles.mjs), and the request settings NVIDIA publishes for each model (sampling values and thinking
-# levels) into model-request-options.json (scripts/update-request-options.mjs). No secret is needed: every source is
+# (scripts/update-profiles.mjs), and the request settings NVIDIA (each model's page) and OpenRouter (its model list)
+# publish for each model (sampling values and thinking levels) into model-request-options.json
+# (scripts/update-request-options.mjs). No secret is needed: every source is
 # public. It runs on GitHub's computers, so no PC has to be switched on.
 on:
   schedule:

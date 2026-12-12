@@ -74,7 +74,21 @@ model's `build.nvidia.com` page carries for its `/chat/completions` endpoint:
 | `sampling` | the sampling values (`temperature`, `top_p`, `top_k`, `min_p` and the penalties) that every one of NVIDIA's example requests for the model sends with the same value; a value the examples disagree on is left out |
 | `reasoningEffort` | the request schema's `reasoning_effort` property: the levels it lists (`values`) and the one it uses when none is sent (`default`) |
 
-A model whose page states neither gets no entry. A page that fails, or that stops stating settings, keeps the old entry,
-so a change to NVIDIA's site never wipes settings; a model that leaves NVIDIA's list is removed; `readAt` changes only
+For OpenRouter it reads OpenRouter's public model list, `https://openrouter.ai/api/v1/models`, once
+([OpenRouter's description of these fields](https://openrouter.ai/docs/use-cases/reasoning-tokens)):
+
+| Field | Where it comes from |
+| --- | --- |
+| `sampling` | the model's `default_parameters` that have a value (`null` means not stated) |
+| `reasoningEffort` | `reasoning.supported_efforts` (listed highest first, stored least first) and `reasoning.default_effort`; the level goes in `reasoning.effort`, the field OpenRouter's chat requests take it in. A model without a list (no effort selection, or `null`, meaning every value) gets no levels |
+
+OpenRouter's `~` aliases (such as `~google/gemini-flash-latest`, which follow the newest model) are skipped, because the
+file's model ids may not start with `~`; the run names them.
+
+`reasoningEffort.field` may only be `reasoning_effort` or `reasoning.effort`, and Weehzi allows only these, so the file
+can never steer another part of a request. Levels are always stored least thinking first.
+
+A model whose page or list entry states neither gets no entry. A page that fails, or that stops stating settings, keeps the old entry,
+so a change to a provider's site never wipes settings; a model that leaves the provider's list is removed; `readAt` changes only
 when the settings changed; and the job writes nothing Weehzi would refuse. `node scripts/update-request-options.mjs
 --dry-run` reads and reports without writing; `node --test scripts/request-options.test.mjs` runs its tests.
