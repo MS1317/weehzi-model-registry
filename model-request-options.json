@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T14:04:46.490Z",
+  "entries": [
+    {
+      "provider": "nvidia",
+      "modelId": "minimaxai/minimax-m3.1-flash",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "nvidia/ising-calibration-1.5-31b",
+      "options": {
+        "sampling": {
+          "temperature": 0.2,
+          "top_p": 1
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/nvidia/ising-calibration-1.5-31b",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "options": {
+        "sampling": {
+          "temperature": 0.6,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning_effort",
+          "values": [
+            "none",
+            "medium",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "nvidia/nemotron-3.5-bolt-e4b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "nvidia/nemotron-3.5-content-safety",
+      "options": {
+        "sampling": {
+          "temperature": 0.01,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/nvidia/nemotron-3.5-content-safety",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning_effort",
+          "values": [
+            "none",
+            "low",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "nvidia/riva-translate-4b-instruct-v2",
+      "options": {
+        "sampling": {
+          "temperature": 0
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/nvidia/riva-translate-4b-instruct-v2",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "poolside/laguna-xs-2.1",
+      "options": {
+        "sampling": {
+          "top_p": 0.7
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/poolside/laguna-xs-2.1",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "thinkingmachines/inkling-2-mini",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 1
+        },
+        "reasoningEffort": {
+          "field": "reasoning_effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/thinkingmachines/inkling-2-mini",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "thinkingmachines/inkling-2-small",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 1
+        },
+        "reasoningEffort": {
+          "field": "reasoning_effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/thinkingmachines/inkling-2-small",
+        "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    }
+  ]
+}

@@ -58,3 +58,23 @@ from the facts. The rules are the context registry's: a page that fails keeps th
 provider's list is removed, `readAt` changes only when what the page says changed, and the job writes nothing that
 Weehzi would refuse. `node scripts/update-profiles.mjs --dry-run` reads and reports without writing;
 `node --test scripts/profiles.test.mjs` runs its tests.
+
+## Request settings: how to call each model
+
+`model-request-options.json` holds what a provider publishes about how to call each model, so Weehzi sends a model the
+values its maker uses and offers exactly the thinking levels its API takes (`packages/shared/src/model-request-options.ts`
+in Weehzi). It is a file of its own for the same reason as the profiles: an installed Weehzi refuses a whole file when
+an entry has a field it does not know.
+
+The same job writes it with `scripts/update-request-options.mjs`. For NVIDIA it reads the OpenAPI description each
+model's `build.nvidia.com` page carries for its `/chat/completions` endpoint:
+
+| Field | Where it comes from |
+| --- | --- |
+| `sampling` | the sampling values (`temperature`, `top_p`, `top_k`, `min_p` and the penalties) that every one of NVIDIA's example requests for the model sends with the same value; a value the examples disagree on is left out |
+| `reasoningEffort` | the request schema's `reasoning_effort` property: the levels it lists (`values`) and the one it uses when none is sent (`default`) |
+
+A model whose page states neither gets no entry. A page that fails, or that stops stating settings, keeps the old entry,
+so a change to NVIDIA's site never wipes settings; a model that leaves NVIDIA's list is removed; `readAt` changes only
+when the settings changed; and the job writes nothing Weehzi would refuse. `node scripts/update-request-options.mjs
+--dry-run` reads and reports without writing; `node --test scripts/request-options.test.mjs` runs its tests.
