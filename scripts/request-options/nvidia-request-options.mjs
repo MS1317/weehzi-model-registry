@@ -91,6 +91,20 @@ function effortOf(spec) {
   return effort;
 }
 
+const HUGGING_FACE_REPO_LINK = /https?:\/\/huggingface\.co\/([A-Za-z0-9][A-Za-z0-9_.-]*\/[A-Za-z0-9][A-Za-z0-9_.-]*)/g;
+
+/**
+ * The Hugging Face repositories ("org/name") the page links to, as written: the model card names where the model's maker
+ * publishes it. Some are not models (datasets, collections); they match no model and are left alone by whoever reads
+ * them (`effortFromSameModel`). A sentence's full stop after a link is not part of the name.
+ */
+export function huggingFaceLinksOf(body) {
+  const { values, texts } = readPageRows(body);
+  const text = [...texts, ...values.map((value) => JSON.stringify(value))].join("\n");
+  const links = [...text.matchAll(HUGGING_FACE_REPO_LINK)].map((match) => match[1].replace(/\.+$/, ""));
+  return [...new Set(links)];
+}
+
 /** The request settings the page states for exactly this model; an empty object when it states none. */
 export function readNvidiaPageRequestOptions(body, modelId) {
   const { values } = readPageRows(body);
@@ -101,8 +115,8 @@ export function readNvidiaPageRequestOptions(body, modelId) {
 }
 
 /**
- * Reads one model's page: `{ kind: "options", source, options }`, `{ kind: "none", source }` when the page states no
- * request settings, or `{ kind: "failed", reason }` when it could not be read.
+ * Reads one model's page: `{ kind: "options", source, options, huggingFaceLinks }`, `{ kind: "none", source,
+ * huggingFaceLinks }` when the page states no request settings, or `{ kind: "failed", reason }` when it could not be read.
  */
 export async function readNvidiaRequestOptions(fetchImpl, modelId, timeoutMs) {
   const source = nvidiaModelPageUrl(modelId);
@@ -110,8 +124,10 @@ export async function readNvidiaRequestOptions(fetchImpl, modelId, timeoutMs) {
     const response = await fetchImpl(source, { headers: { RSC: "1", Accept: DATA_ROWS }, signal: AbortSignal.timeout(timeoutMs) });
     if (!response.ok) return { kind: "failed", reason: `HTTP ${response.status}` };
     if (!String(response.headers.get("content-type") ?? "").toLowerCase().includes(DATA_ROWS)) return { kind: "failed", reason: "not the data rows" };
-    const options = readNvidiaPageRequestOptions(new Uint8Array(await response.arrayBuffer()), modelId);
-    return Object.keys(options).length > 0 ? { kind: "options", source, options } : { kind: "none", source };
+    const body = new Uint8Array(await response.arrayBuffer());
+    const options = readNvidiaPageRequestOptions(body, modelId);
+    const huggingFaceLinks = huggingFaceLinksOf(body);
+    return Object.keys(options).length > 0 ? { kind: "options", source, options, huggingFaceLinks } : { kind: "none", source, huggingFaceLinks };
   } catch (error) {
     return { kind: "failed", reason: error instanceof Error ? error.message : String(error) };
   }

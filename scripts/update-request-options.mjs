@@ -13,8 +13,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { listNvidiaModels } from "./nvidia-build-catalog.mjs";
-import { readNvidiaRequestOptions } from "./request-options/nvidia-request-options.mjs";
-import { loadOpenRouterRequestOptions } from "./request-options/openrouter-request-options.mjs";
+import { EFFORT_FIELD as NVIDIA_EFFORT_FIELD, readNvidiaRequestOptions } from "./request-options/nvidia-request-options.mjs";
+import { effortFromSameModel, loadOpenRouterRequestOptions, OPENROUTER_MODELS_URL } from "./request-options/openrouter-request-options.mjs";
 import { checkRequestOptions, mergeProviderRequestOptions, REQUEST_OPTIONS_SCHEMA_VERSION } from "./request-options/request-options.mjs";
 
 const FILE = path.join(path.dirname(path.dirname(fileURLToPath(import.meta.url))), "model-request-options.json");
@@ -52,15 +52,60 @@ async function readAll(read, ids) {
   return readings;
 }
 
+/**
+ * NVIDIA models whose page lists no levels get the levels OpenRouter publishes for the same model, matched by the Hugging
+ * Face repository the page links to (`effortFromSameModel`), sent in NVIDIA's own field. When OpenRouter's list could not
+ * be read this run, a model keeps the levels it got that way before, so they do not come and go with OpenRouter's site.
+ */
+function addLevelsFromSameModel(nvidia, openRouter, oldEntries) {
+  if (!nvidia || nvidia.error) return [];
+  const previous = new Map(oldEntries.filter((entry) => entry.provider === "nvidia").map((entry) => [entry.modelId, entry]));
+  const added = [];
+  for (const [modelId, reading] of nvidia.readings) {
+    if (reading.kind !== "options" && reading.kind !== "none") continue;
+    if (reading.options?.reasoningEffort) continue;
+    let effort;
+    let source;
+    const found = openRouter && !openRouter.error ? effortFromSameModel(reading.huggingFaceLinks, openRouter.effortsByRepo, NVIDIA_EFFORT_FIELD) : undefined;
+    if (found) {
+      effort = found.effort;
+      source = `${reading.source} (levels: ${OPENROUTER_MODELS_URL}, huggingface.co/${found.repo})`;
+    } else if (openRouter?.error) {
+      const before = previous.get(modelId);
+      if (before?.options.reasoningEffort && before.provenance.source.includes(OPENROUTER_MODELS_URL)) {
+        effort = before.options.reasoningEffort;
+        source = before.provenance.source;
+      }
+    }
+    if (!effort) continue;
+    nvidia.readings.set(modelId, { kind: "options", source, options: { ...(reading.options ?? {}), reasoningEffort: effort }, huggingFaceLinks: reading.huggingFaceLinks });
+    added.push(modelId);
+  }
+  return added;
+}
+
 async function main() {
   const dryRun = process.argv.includes("--dry-run");
   const current = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, "utf8")) : { schemaVersion: REQUEST_OPTIONS_SCHEMA_VERSION, generatedAt: new Date(0).toISOString(), entries: [] };
   const now = new Date().toISOString();
   let entries = current.entries;
   let failed = false;
+  // Every provider is read first, so one provider's levels can fill in for the same model at another.
+  const loaded = new Map();
   for (const provider of PROVIDERS) {
     try {
-      const { ids, readings, skipped = [] } = await provider.load(fetch, REQUEST_TIMEOUT_MS);
+      loaded.set(provider.id, await provider.load(fetch, REQUEST_TIMEOUT_MS));
+    } catch (error) {
+      loaded.set(provider.id, { error });
+    }
+  }
+  const withLevelsFromSameModel = addLevelsFromSameModel(loaded.get("nvidia"), loaded.get("openrouter"), current.entries);
+  if (withLevelsFromSameModel.length > 0) console.log(`NVIDIA: levels from OpenRouter's list for the same model (by Hugging Face repository): ${withLevelsFromSameModel.join(", ")}`);
+  for (const provider of PROVIDERS) {
+    try {
+      const result = loaded.get(provider.id);
+      if (result.error) throw result.error;
+      const { ids, readings, skipped = [] } = result;
       if (ids.length === 0) throw new Error("the list named no models; the site may have changed");
       const { entries: providerEntries, report } = mergeProviderRequestOptions(entries, provider.id, readings, ids, now);
       entries = [...entries.filter((entry) => entry.provider !== provider.id), ...providerEntries];

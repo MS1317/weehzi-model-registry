@@ -107,3 +107,40 @@ test("the file takes a level in NVIDIA's or OpenRouter's field and refuses any o
   assert.deepEqual(checkRequestOptions(file("reasoning_effort")), []);
   assert.equal(checkRequestOptions(file("max_tokens")).length, 1);
 });
+
+// Found 2026-12-13: NVIDIA's API description for minimaxai/minimax-m3.1-flash lists no `reasoning_effort`, while its card
+// names five levels and NVIDIA's API takes them; OpenRouter lists the same model's levels under the same Hugging Face
+// repository the NVIDIA page links to.
+test("NVIDIA: the Hugging Face repositories a page links to, read from its model card text", async () => {
+  const { huggingFaceLinksOf } = await import("./request-options/nvidia-request-options.mjs");
+  const card = "Weights: [MiniMax-M3.1-Flash](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash). Data: https://huggingface.co/datasets/org/set.";
+  const cardBytes = new TextEncoder().encode(card);
+  const body = new TextEncoder().encode(`0:["$","div",null,{}]\n7:T${cardBytes.length.toString(16)},${card}`);
+  assert.deepEqual(huggingFaceLinksOf(body), ["MiniMaxAI/MiniMax-M3.1-Flash", "datasets/org"]);
+});
+
+test("the same model's levels come from OpenRouter only for exactly one linked model, and only when its entries agree", async () => {
+  const { effortFromSameModel, loadOpenRouterRequestOptions } = await import("./request-options/openrouter-request-options.mjs");
+  const five = ["max", "xhigh", "high", "medium", "low"];
+  const list = { data: [
+    { id: "minimax/minimax-m3.1-flash", hugging_face_id: "MiniMaxAI/MiniMax-M3.1-Flash", reasoning: { supported_efforts: five, default_effort: "max" } },
+    { id: "minimax/minimax-m3.1-flash:batch", hugging_face_id: "MiniMaxAI/MiniMax-M3.1-Flash", reasoning: { supported_efforts: five, default_effort: "max" } },
+    { id: "a/one", hugging_face_id: "org/one", reasoning: { supported_efforts: ["high", "low"] } },
+    { id: "a/one-other", hugging_face_id: "org/one", reasoning: { supported_efforts: ["high", "none"] } },
+    { id: "b/two", hugging_face_id: "org/two", reasoning: { supported_efforts: ["high", "low"] } },
+    { id: "c/off-or-high", hugging_face_id: "org/off-or-high", reasoning: { supported_efforts: ["high", "none"], default_effort: "high" } },
+    { id: "d/three", hugging_face_id: "org/three", reasoning: { supported_efforts: ["high", "low", "none"], default_effort: "none" } },
+  ] };
+  const fakeFetch = async () => new Response(JSON.stringify(list), { status: 200 });
+  const { effortsByRepo } = await loadOpenRouterRequestOptions(fakeFetch, 1000);
+  assert.deepEqual(effortFromSameModel(["MiniMaxAI/MiniMax-M3.1-Flash", "datasets/org"], effortsByRepo, "reasoning_effort"), {
+    effort: { field: "reasoning_effort", values: ["low", "medium", "high", "xhigh", "max"], default: "max" },
+    repo: "minimaxai/minimax-m3.1-flash",
+  });
+  assert.equal(effortFromSameModel(["org/one"], effortsByRepo, "reasoning_effort"), undefined, "OpenRouter's entries for it disagree");
+  assert.equal(effortFromSameModel(["org/two", "MiniMaxAI/MiniMax-M3.1-Flash"], effortsByRepo, "reasoning_effort"), undefined, "two linked models: which one the page is about is not known");
+  assert.equal(effortFromSameModel(["org/off-or-high"], effortsByRepo, "reasoning_effort"), undefined, "OpenRouter's off position is not a level; one level left is no choice");
+  assert.deepEqual(effortFromSameModel(["org/three"], effortsByRepo, "reasoning_effort").effort, { field: "reasoning_effort", values: ["low", "high"] }, "an off default is no level to preselect");
+  assert.equal(effortFromSameModel(["org/unlisted"], effortsByRepo, "reasoning_effort"), undefined);
+  assert.equal(effortFromSameModel([], effortsByRepo, "reasoning_effort"), undefined);
+});

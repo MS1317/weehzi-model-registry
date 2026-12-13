@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T23:22:33.801Z",
+  "generatedAt": "2026-12-13T10:28:49.903Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -9,11 +9,22 @@
         "sampling": {
           "temperature": 1,
           "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning_effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "max"
         }
       },
       "provenance": {
-        "source": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash",
-        "readAt": "2026-12-12T14:04:46.490Z"
+        "source": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash (levels: https://openrouter.ai/api/v1/models, huggingface.co/minimaxai/minimax-m3.1-flash)",
+        "readAt": "2026-12-13T10:28:49.903Z"
       }
     },
     {
