@@ -78,10 +78,20 @@ function addLevelsFromSameModel(nvidia, openRouter, oldEntries) {
       }
     }
     if (!effort) continue;
-    nvidia.readings.set(modelId, { kind: "options", source, options: { ...(reading.options ?? {}), reasoningEffort: effort }, huggingFaceLinks: reading.huggingFaceLinks });
+    nvidia.readings.set(modelId, { kind: "options", source, options: { ...(reading.options ?? {}), reasoningEffort: effort }, huggingFaceLinks: reading.huggingFaceLinks, mentionsEffort: reading.mentionsEffort });
     added.push(modelId);
   }
   return added;
+}
+
+/** NVIDIA models whose page names the thinking-level field while no levels were read for them (`mentionsEffortField`). */
+function levelsNotRead(nvidia) {
+  if (!nvidia || nvidia.error) return [];
+  const missed = [];
+  for (const [modelId, reading] of nvidia.readings) {
+    if ((reading.kind === "options" || reading.kind === "none") && reading.mentionsEffort && !reading.options?.reasoningEffort) missed.push(modelId);
+  }
+  return missed;
 }
 
 async function main() {
@@ -101,6 +111,11 @@ async function main() {
   }
   const withLevelsFromSameModel = addLevelsFromSameModel(loaded.get("nvidia"), loaded.get("openrouter"), current.entries);
   if (withLevelsFromSameModel.length > 0) console.log(`NVIDIA: levels from OpenRouter's list for the same model (by Hugging Face repository): ${withLevelsFromSameModel.join(", ")}`);
+  const missedLevels = levelsNotRead(loaded.get("nvidia"));
+  if (missedLevels.length > 0) {
+    failed = true;
+    console.error(`NVIDIA: these pages name ${NVIDIA_EFFORT_FIELD} but no levels were read for them; the reader does not understand their page yet: ${missedLevels.join(", ")}`);
+  }
   for (const provider of PROVIDERS) {
     try {
       const result = loaded.get(provider.id);

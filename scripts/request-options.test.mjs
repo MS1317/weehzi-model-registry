@@ -144,3 +144,24 @@ test("the same model's levels come from OpenRouter only for exactly one linked m
   assert.equal(effortFromSameModel(["org/unlisted"], effortsByRepo, "reasoning_effort"), undefined);
   assert.equal(effortFromSameModel([], effortsByRepo, "reasoning_effort"), undefined);
 });
+
+// Found 2026-12-13: partner pages (mistralai/mistral-large-4-1t-a52b) describe the endpoint as /v1/chat/completions, and
+// the reader looked only for /chat/completions, so the model's levels and sampling were never read.
+test("NVIDIA: the levels of a partner page whose endpoint path starts with /v1", () => {
+  const mistral = "mistralai/mistral-large-4-1t-a52b";
+  const spec = {
+    paths: { "/v1/chat/completions": { post: { requestBody: { content: { "application/json": { schema: { $ref: "#/components/schemas/Req" } } } } } } },
+    components: { schemas: { Req: { properties: { model: { type: "string", default: mistral }, reasoning_effort: { type: "string", enum: ["low", "medium", "high"], default: "high" } } } } },
+  };
+  assert.deepEqual(readNvidiaPageRequestOptions(page(spec), mistral), {
+    reasoningEffort: { field: "reasoning_effort", values: ["low", "medium", "high"], default: "high" },
+  });
+});
+
+test("NVIDIA: a page that names the thinking-level field is noticed, so missed levels can fail the update", async () => {
+  const { mentionsEffortField } = await import("./request-options/nvidia-request-options.mjs");
+  const card = "Set `reasoning_effort` in the chat template: low, medium, high.";
+  const cardBytes = new TextEncoder().encode(card);
+  assert.equal(mentionsEffortField(new TextEncoder().encode(`7:T${cardBytes.length.toString(16)},${card}`)), true);
+  assert.equal(mentionsEffortField(new TextEncoder().encode('0:["$","div",null,{}]\n')), false);
+});

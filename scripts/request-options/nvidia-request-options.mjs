@@ -15,7 +15,15 @@ import { nvidiaModelPageUrl, readPageRows } from "../nvidia-build-catalog.mjs";
 import { SAMPLING_FIELDS } from "./request-options.mjs";
 
 const DATA_ROWS = "text/x-component";
-const CHAT_PATH = "/chat/completions";
+/**
+ * The chat endpoint, however the description spells its path: "/chat/completions" on most pages, "/v1/chat/completions" on
+ * partner pages (mistralai/mistral-large-4-1t-a52b and stepfun-ai/step-5-preview, read 2026-12-13, were missed before).
+ */
+const CHAT_PATH_END = "/chat/completions";
+
+function chatPathOf(spec) {
+  return Object.keys(spec?.paths ?? {}).find((path) => path.endsWith(CHAT_PATH_END) && spec.paths[path]?.post);
+}
 /** The request field NVIDIA's API describes for a model's thinking level. */
 export const EFFORT_FIELD = "reasoning_effort";
 
@@ -34,7 +42,7 @@ function chatSpecFor(values, modelId) {
   for (const value of values) {
     walk(value, (node) => {
       const spec = node.openAPISpec ?? node.openApiSpec;
-      if (!found && spec?.paths?.[CHAT_PATH]?.post) found = spec;
+      if (!found && chatPathOf(spec)) found = spec;
     });
   }
   if (!found) return undefined;
@@ -52,12 +60,12 @@ function resolve(spec, schema) {
 }
 
 function requestSchema(spec) {
-  const post = spec.paths[CHAT_PATH].post;
+  const post = spec.paths[chatPathOf(spec)].post;
   return resolve(spec, post.requestBody?.content?.["application/json"]?.schema);
 }
 
 function examplesFor(spec, modelId) {
-  const examples = spec.paths[CHAT_PATH].post["x-nvai-meta"]?.examples;
+  const examples = spec.paths[chatPathOf(spec)].post["x-nvai-meta"]?.examples;
   if (!Array.isArray(examples)) return [];
   const bodies = [];
   for (const example of examples) {
@@ -115,8 +123,20 @@ export function readNvidiaPageRequestOptions(body, modelId) {
 }
 
 /**
- * Reads one model's page: `{ kind: "options", source, options, huggingFaceLinks }`, `{ kind: "none", source,
- * huggingFaceLinks }` when the page states no request settings, or `{ kind: "failed", reason }` when it could not be read.
+ * True when the page names the thinking-level field anywhere (its API description, its examples or its card). A page
+ * that names it while no levels were read for the model is a page this reader does not understand yet, and the update
+ * says so and fails (`update-request-options.mjs`), so a new page format shows up the same day instead of as a model
+ * without its levels in Weehzi (owner, 2026-12-13: levels went missing for one model after another).
+ */
+export function mentionsEffortField(body) {
+  const text = new TextDecoder().decode(body);
+  return text.includes(EFFORT_FIELD);
+}
+
+/**
+ * Reads one model's page: `{ kind: "options", source, options, huggingFaceLinks, mentionsEffort }`, `{ kind: "none",
+ * source, huggingFaceLinks, mentionsEffort }` when the page states no request settings, or `{ kind: "failed", reason }`
+ * when it could not be read.
  */
 export async function readNvidiaRequestOptions(fetchImpl, modelId, timeoutMs) {
   const source = nvidiaModelPageUrl(modelId);
@@ -127,7 +147,8 @@ export async function readNvidiaRequestOptions(fetchImpl, modelId, timeoutMs) {
     const body = new Uint8Array(await response.arrayBuffer());
     const options = readNvidiaPageRequestOptions(body, modelId);
     const huggingFaceLinks = huggingFaceLinksOf(body);
-    return Object.keys(options).length > 0 ? { kind: "options", source, options, huggingFaceLinks } : { kind: "none", source, huggingFaceLinks };
+    const mentionsEffort = mentionsEffortField(body);
+    return Object.keys(options).length > 0 ? { kind: "options", source, options, huggingFaceLinks, mentionsEffort } : { kind: "none", source, huggingFaceLinks, mentionsEffort };
   } catch (error) {
     return { kind: "failed", reason: error instanceof Error ? error.message : String(error) };
   }
