@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T10:41:00.934Z",
+  "generatedAt": "2026-12-14T19:33:32.575Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -1185,6 +1185,26 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-14T19:33:32.575Z"
       }
     },
     {
@@ -5815,6 +5835,29 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3:free",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-14T19:33:32.575Z"
       }
     },
     {
