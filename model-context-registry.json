@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "registryVersion": "2026-12-11.1",
-  "generatedAt": "2026-12-11T19:47:09.269Z",
+  "registryVersion": "2026-12-15.1",
+  "generatedAt": "2026-12-15T23:22:53.349Z",
   "entries": [
     {
       "provider": "openai",
@@ -857,15 +857,6 @@
     },
     {
       "provider": "nvidia",
-      "modelId": "mistralai/mistral-large-4-1t-a52b",
-      "contextWindow": 262144,
-      "provenance": {
-        "source": "https://build.nvidia.com/mistralai/mistral-large-4-1t-a52b",
-        "verifiedAt": "2026-11-08T21:35:37.329Z"
-      }
-    },
-    {
-      "provider": "nvidia",
       "modelId": "nvidia/ising-calibration-1.5-31b",
       "contextWindow": 262144,
       "provenance": {
@@ -902,15 +893,6 @@
     },
     {
       "provider": "nvidia",
-      "modelId": "nvidia/nemotron-3.5-content-safety",
-      "contextWindow": 131072,
-      "provenance": {
-        "source": "https://build.nvidia.com/nvidia/nemotron-3.5-content-safety",
-        "verifiedAt": "2026-11-08T21:35:37.329Z"
-      }
-    },
-    {
-      "provider": "nvidia",
       "modelId": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "contextWindow": 1048576,
       "provenance": {
@@ -934,6 +916,15 @@
       "provenance": {
         "source": "https://build.nvidia.com/poolside/laguna-xs-2.1",
         "verifiedAt": "2026-11-08T21:35:37.329Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "qwen/qwen4-35b-a3b",
+      "contextWindow": 1048576,
+      "provenance": {
+        "source": "https://build.nvidia.com/qwen/qwen4-35b-a3b",
+        "verifiedAt": "2026-12-15T23:22:53.349Z"
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T19:33:32.575Z",
+  "generatedAt": "2026-12-15T23:23:16.421Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -25,25 +25,6 @@
       "provenance": {
         "source": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash (levels: https://openrouter.ai/api/v1/models, huggingface.co/minimaxai/minimax-m3.1-flash)",
         "readAt": "2026-12-13T10:28:49.903Z"
-      }
-    },
-    {
-      "provider": "nvidia",
-      "modelId": "mistralai/mistral-large-4-1t-a52b",
-      "options": {
-        "reasoningEffort": {
-          "field": "reasoning_effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "default": "high"
-        }
-      },
-      "provenance": {
-        "source": "https://build.nvidia.com/mistralai/mistral-large-4-1t-a52b",
-        "readAt": "2026-12-13T10:41:00.934Z"
       }
     },
     {
@@ -113,20 +94,6 @@
     },
     {
       "provider": "nvidia",
-      "modelId": "nvidia/nemotron-3.5-content-safety",
-      "options": {
-        "sampling": {
-          "temperature": 0.01,
-          "top_p": 0.95
-        }
-      },
-      "provenance": {
-        "source": "https://build.nvidia.com/nvidia/nemotron-3.5-content-safety",
-        "readAt": "2026-12-12T14:04:46.490Z"
-      }
-    },
-    {
-      "provider": "nvidia",
       "modelId": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "options": {
         "sampling": {
@@ -186,6 +153,25 @@
       "provenance": {
         "source": "https://build.nvidia.com/poolside/laguna-xs-2.1",
         "readAt": "2026-12-12T14:04:46.490Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "qwen/qwen4-35b-a3b",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning_effort",
+          "values": [
+            "low",
+            "high",
+            "xhigh"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://build.nvidia.com/qwen/qwen4-35b-a3b (levels: https://openrouter.ai/api/v1/models, huggingface.co/qwen/qwen4-35b-a3b)",
+        "readAt": "2026-12-15T23:23:16.421Z"
       }
     },
     {
@@ -1205,6 +1191,26 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-14T19:33:32.575Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-15T23:23:16.421Z"
       }
     },
     {
