@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "registryVersion": "2026-12-15.1",
-  "generatedAt": "2026-12-15T23:22:53.349Z",
+  "registryVersion": "2026-12-16.1",
+  "generatedAt": "2026-12-16T14:33:15.001Z",
   "entries": [
     {
       "provider": "openai",
@@ -889,6 +889,15 @@
       "provenance": {
         "source": "https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b",
         "verifiedAt": "2026-11-08T21:35:37.329Z"
+      }
+    },
+    {
+      "provider": "nvidia",
+      "modelId": "nvidia/nemotron-3.5-decision-8b",
+      "contextWindow": 131072,
+      "provenance": {
+        "source": "https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b",
+        "verifiedAt": "2026-12-16T14:33:15.001Z"
       }
     },
     {

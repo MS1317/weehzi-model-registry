@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:23:16.421Z",
+  "generatedAt": "2026-12-16T14:33:36.340Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -2118,7 +2118,7 @@
     },
     {
       "provider": "openrouter",
-      "modelId": "meta/muse-ember-1.1:free",
+      "modelId": "meta/muse-ember-1.1",
       "options": {
         "reasoningEffort": {
           "field": "reasoning.effort",
@@ -2135,7 +2135,7 @@
       },
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
-        "readAt": "2026-12-12T23:22:33.801Z"
+        "readAt": "2026-12-16T14:33:36.340Z"
       }
     },
     {
