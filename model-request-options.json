@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:49:14.263Z",
+  "generatedAt": "2026-12-18T19:49:48.308Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -1861,6 +1861,48 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-helium",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-18T19:49:48.308Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "google/gemini-helium:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-18T19:49:48.308Z"
       }
     },
     {
