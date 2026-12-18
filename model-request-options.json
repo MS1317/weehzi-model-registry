@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:47:21.670Z",
+  "generatedAt": "2026-12-18T09:49:14.263Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -1215,6 +1215,26 @@
     },
     {
       "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-18T09:49:14.263Z"
+      }
+    },
+    {
+      "provider": "openrouter",
       "modelId": "deepseek/deepseek-v4.1-flash:batch",
       "options": {
         "reasoningEffort": {
@@ -2232,50 +2252,7 @@
     },
     {
       "provider": "openrouter",
-      "modelId": "meta/muse-spark-1.2-contributor",
-      "options": {
-        "reasoningEffort": {
-          "field": "reasoning.effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh"
-          ],
-          "default": "medium"
-        }
-      },
-      "provenance": {
-        "source": "https://openrouter.ai/api/v1/models",
-        "readAt": "2026-12-12T23:22:33.801Z"
-      }
-    },
-    {
-      "provider": "openrouter",
       "modelId": "meta/muse-spark-1.3",
-      "options": {
-        "reasoningEffort": {
-          "field": "reasoning.effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "default": "medium"
-        }
-      },
-      "provenance": {
-        "source": "https://openrouter.ai/api/v1/models",
-        "readAt": "2026-12-12T23:22:33.801Z"
-      }
-    },
-    {
-      "provider": "openrouter",
-      "modelId": "meta/muse-spark-1.3-contributor",
       "options": {
         "reasoningEffort": {
           "field": "reasoning.effort",
