@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T10:49:14.991Z",
+  "generatedAt": "2026-12-21T22:39:59.097Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -717,6 +717,27 @@
     },
     {
       "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-5.6",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-21T22:39:59.097Z"
+      }
+    },
+    {
+      "provider": "openrouter",
       "modelId": "anthropic/claude-sonnet-4.5",
       "options": {
         "sampling": {
@@ -855,6 +876,27 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-sonnet-5.6",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-21T22:39:59.097Z"
       }
     },
     {
@@ -2890,6 +2932,29 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "moonshotai/kimi-k3.1-pro:tee",
+      "options": {
+        "sampling": {
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-21T22:39:59.097Z"
       }
     },
     {
@@ -5218,6 +5283,28 @@
     },
     {
       "provider": "openrouter",
+      "modelId": "subquadratic/subq-savant-1.5",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-21T22:39:59.097Z"
+      }
+    },
+    {
+      "provider": "openrouter",
       "modelId": "tencent/hy4",
       "options": {
         "reasoningEffort": {
@@ -6021,6 +6108,29 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-14T19:33:32.575Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.3:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-21T22:39:59.097Z"
       }
     },
     {

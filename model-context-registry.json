@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "registryVersion": "2026-12-16.1",
-  "generatedAt": "2026-12-16T14:33:15.001Z",
+  "registryVersion": "2026-12-21.1",
+  "generatedAt": "2026-12-21T22:39:37.121Z",
   "entries": [
     {
       "provider": "openai",
@@ -574,6 +574,16 @@
       "provenance": {
         "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
         "verifiedAt": "2026-11-17T22:57:40.379Z"
+      }
+    },
+    {
+      "provider": "openai",
+      "modelId": "gpt-6.2-cyber",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "provenance": {
+        "source": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+        "verifiedAt": "2026-12-21T22:39:37.121Z"
       }
     },
     {
