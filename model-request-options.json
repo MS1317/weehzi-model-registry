@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T22:39:59.097Z",
+  "generatedAt": "2026-12-22T20:53:10.673Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -738,6 +738,27 @@
     },
     {
       "provider": "openrouter",
+      "modelId": "anthropic/claude-opus-5.6:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-22T20:53:10.673Z"
+      }
+    },
+    {
+      "provider": "openrouter",
       "modelId": "anthropic/claude-sonnet-4.5",
       "options": {
         "sampling": {
@@ -897,6 +918,27 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-21T22:39:59.097Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "anthropic/claude-sonnet-5.6:batch",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-22T20:53:10.673Z"
       }
     },
     {
@@ -4607,6 +4649,29 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "particle-ai/particle-1:free",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-22T20:53:10.673Z"
       }
     },
     {
