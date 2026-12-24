@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:36:07.523Z",
+  "generatedAt": "2026-12-24T20:42:18.914Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -5530,28 +5530,6 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-21T10:49:14.991Z"
-      }
-    },
-    {
-      "provider": "openrouter",
-      "modelId": "thinkingmachines/inkling-small",
-      "options": {
-        "reasoningEffort": {
-          "field": "reasoning.effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "max"
-          ],
-          "default": "high"
-        }
-      },
-      "provenance": {
-        "source": "https://openrouter.ai/api/v1/models",
-        "readAt": "2026-12-12T23:22:33.801Z"
       }
     },
     {
