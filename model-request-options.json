@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:42:18.914Z",
+  "generatedAt": "2026-12-25T20:37:45.084Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -3016,6 +3016,30 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-21T22:39:59.097Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "options": {
+        "sampling": {
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-25T20:37:45.084Z"
       }
     },
     {
