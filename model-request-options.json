@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T10:14:38.717Z",
+  "generatedAt": "2026-12-26T19:27:39.716Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -2793,6 +2793,19 @@
     },
     {
       "provider": "openrouter",
+      "modelId": "mistralai/mistral-nemo:tee",
+      "options": {
+        "sampling": {
+          "temperature": 0.3
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-26T19:27:39.716Z"
+      }
+    },
+    {
+      "provider": "openrouter",
       "modelId": "mistralai/mistral-small-24b-instruct-2501",
       "options": {
         "sampling": {
@@ -2924,29 +2937,6 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
-      }
-    },
-    {
-      "provider": "openrouter",
-      "modelId": "moonshotai/kimi-k3:tee",
-      "options": {
-        "sampling": {
-          "top_p": 0.95
-        },
-        "reasoningEffort": {
-          "field": "reasoning.effort",
-          "values": [
-            "none",
-            "low",
-            "high",
-            "max"
-          ],
-          "default": "max"
-        }
-      },
-      "provenance": {
-        "source": "https://openrouter.ai/api/v1/models",
-        "readAt": "2026-12-19T09:23:12.725Z"
       }
     },
     {
@@ -4839,6 +4829,20 @@
     },
     {
       "provider": "openrouter",
+      "modelId": "qwen/qwen3-coder-next:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-26T19:27:39.716Z"
+      }
+    },
+    {
+      "provider": "openrouter",
       "modelId": "qwen/qwen3-vl-235b-a22b-instruct",
       "options": {
         "sampling": {
@@ -4865,6 +4869,22 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "options": {
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "repetition_penalty": 1
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-26T19:27:39.716Z"
       }
     },
     {
