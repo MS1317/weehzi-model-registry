@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T20:37:45.084Z",
+  "generatedAt": "2026-12-26T10:14:38.717Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -5446,6 +5446,24 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-24T10:36:07.523Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "tencent/hy4.1-flash:tee",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "none",
+            "high"
+          ],
+          "default": "high"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-26T10:14:38.717Z"
       }
     },
     {
