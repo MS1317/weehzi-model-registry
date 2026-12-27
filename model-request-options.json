@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T19:27:39.716Z",
+  "generatedAt": "2026-12-27T10:28:16.000Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -1049,6 +1049,20 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "deepseek/deepseek-v3.2:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-27T10:28:16.000Z"
       }
     },
     {
@@ -2326,6 +2340,31 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-19T09:23:12.725Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "meta/muse-glimmer-1.5:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-27T10:28:16.000Z"
       }
     },
     {
@@ -4621,6 +4660,25 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "openai/gpt-oss-120b:tee",
+      "options": {
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "default": "medium"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-27T10:28:16.000Z"
       }
     },
     {
