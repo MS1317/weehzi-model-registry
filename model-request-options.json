@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T00:14:10.324Z",
+  "generatedAt": "2026-12-31T21:26:33.089Z",
   "entries": [
     {
       "provider": "nvidia",
@@ -2574,32 +2574,6 @@
             "max"
           ],
           "default": "max"
-        }
-      },
-      "provenance": {
-        "source": "https://openrouter.ai/api/v1/models",
-        "readAt": "2026-12-12T23:22:33.801Z"
-      }
-    },
-    {
-      "provider": "openrouter",
-      "modelId": "mistralai/codestral-2508",
-      "options": {
-        "sampling": {
-          "temperature": 0.3
-        }
-      },
-      "provenance": {
-        "source": "https://openrouter.ai/api/v1/models",
-        "readAt": "2026-12-12T23:22:33.801Z"
-      }
-    },
-    {
-      "provider": "openrouter",
-      "modelId": "mistralai/codestral-2508:batch",
-      "options": {
-        "sampling": {
-          "temperature": 0.3
         }
       },
       "provenance": {
@@ -6314,6 +6288,29 @@
       "provenance": {
         "source": "https://openrouter.ai/api/v1/models",
         "readAt": "2026-12-12T23:22:33.801Z"
+      }
+    },
+    {
+      "provider": "openrouter",
+      "modelId": "z-ai/glm-5.4:tee",
+      "options": {
+        "sampling": {
+          "temperature": 1,
+          "top_p": 0.95
+        },
+        "reasoningEffort": {
+          "field": "reasoning.effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ],
+          "default": "max"
+        }
+      },
+      "provenance": {
+        "source": "https://openrouter.ai/api/v1/models",
+        "readAt": "2026-12-31T21:26:33.089Z"
       }
     },
     {
